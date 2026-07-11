@@ -1,0 +1,14 @@
+# Binários
+/desafio-multithreading
+/desafio-multithreading.exe
+*.exe
+*.exe~
+*.test
+
+# Cobertura de testes
+*.out
+coverage.html
+
+# Editores / IDEs
+.idea/
+.vscode/
